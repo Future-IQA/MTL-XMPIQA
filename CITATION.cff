@@ -5,6 +5,8 @@ type: software
 authors:
   - family-names: "Chang"
     given-names: "Jiashuo"
+  - family-names: "Li"
+    given-names: "Zhengyi"
   - family-names: "Men"
     given-names: "Hui"
   - family-names: "Lin"
