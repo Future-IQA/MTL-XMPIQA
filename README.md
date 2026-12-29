@@ -2,11 +2,12 @@
 
 **MTL-XMPIQA: Multitask Learning for Explainable Macro Photography Image Quality Assessment**
 
-[Jiashuo Chang](https://github.com/SJHPCJS)<sup>1</sup>, Hui Men<sup>2,*</sup>, Hanhe Lin<sup>3</sup>
+[Jiashuo Chang](https://github.com/SJHPCJS)<sup>1</sup>, Zhengyi Li<sup>2</sup>, Hui Men<sup>3,*</sup>, Hanhe Lin<sup>4</sup>
 
 <sup>1</sup> College of Computing and Data Science, Nanyang Technological University, Singapore.<br>
-<sup>2</sup> School of Software, Dalian University of Foreign Languages, China.<br>
-<sup>3</sup> Faculty of Science, Engineering, and Business, University of Dundee, United Kingdom.
+<sup>2</sup> Information Hub, Hong Kong University of Science and Technology (Guangzhou), China.<br>
+<sup>3</sup> School of Software, Dalian University of Foreign Languages, China.<br>
+<sup>4</sup> Faculty of Science, Engineering, and Business, University of Dundee, United Kingdom.
 
 <sup>*</sup> Corresponding author: [huimen1217@gmail.com](mailto:huimen1217@gmail.com).
 
